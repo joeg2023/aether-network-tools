@@ -81,7 +81,7 @@ require_once __DIR__ . '/includes/layout/header.php';
     <!-- Tiny keyboard shortcut hint (hero area) -->
     <div class="text-center mb-6">
         <span class="inline-flex items-center gap-x-1.5 text-[10px] tracking-[1.5px] text-zinc-600">
-            Pro tip: Press <span class="font-mono text-zinc-500">⌘K</span> / <span class="font-mono text-zinc-500">Ctrl+K</span> to focus
+            Pro tip: Press <span class="font-mono text-zinc-500">⌨K</span> / <span class="font-mono text-zinc-500">Ctrl+K</span> to focus
         </span>
     </div>
 
